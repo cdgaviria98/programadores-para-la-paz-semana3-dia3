@@ -1,47 +1,50 @@
 Conceptos básicos de while – Semana 3 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Cristian David Gaviria Mosquera
+Fecha: 4 de mayo de 2025
+Nombre de la rama: cristian_gaviria
 
 Responde con tus propias palabras.
 
-1. ¿Qué significa repetir instrucciones en programación?
 
-Respuesta:
+1. ¿Qué significa repetir instrucciones en programación?
+    Respuesta: Es hacer que la computadora ejecute el mismo bloque de código varias 
+    veces sin tener que escribirlo una y otra vez. Se usa para automatizar tareas 
+    repetitivas.
 
 2. ¿Qué es un ciclo while?
-
-Respuesta:
+    Respuesta: Es una estructura que le dice al programa: "mientras esta condición sea 
+    verdad, sigue haciendo esto". Se detiene apenas la condición deja de cumplirse.
 
 3. ¿Qué significa la condición dentro de un while?
-
-Respuesta:
+    Respuesta: Es la "regla" o el permiso para que el ciclo continúe. Si la respuesta a 
+    la condición es "sí", el ciclo da otra vuelta; si es "no", el ciclo se rompe.
 
 4. ¿Por qué es importante cambiar una variable dentro del while?
-
-Respuesta:
+    Respuesta: Para que el ciclo tenga un final. Si no cambias nada, la condición 
+    siempre será verdadera y el programa nunca dejará de repetir la instrucción.
 
 5. ¿Qué es un ciclo infinito?
-
-Respuesta:
+    Respuesta: Es un error donde el ciclo nunca se detiene porque la condición 
+    siempre es verdad. Esto puede hacer que tu computadora se bloquee o se ponga 
+    muy lenta.
 
 6. ¿Qué hace el comando npm run practicar?
-
-Respuesta:
+    Respuesta: Ejecuta un acceso directo (script) que configuraste para lanzar tu 
+    código de Node.js de forma rápida y profesional.
 
 7. ¿Dónde está definido el comando practicar?
-
-Respuesta:
+    Respuesta: Dentro del archivo package.json, específicamente en la sección 
+    llamada "scripts".
 
 8. ¿Qué diferencia hay entre node archivo.js y npm run practicar?
-
-Respuesta:
+    Respuesta: node archivo.js es la orden directa para ejecutar un archivo; 
+    npm run practicar es un "apodo" o atajo que puede incluir varias órdenes juntas.
 
 9. ¿Cómo puede servir un while para revisar varias fuentes de información?
+    Respuesta: Imagina que tienes una lista de noticias; el while permite pasar por 
+    cada una, revisarla y verificar si es confiable hasta terminar con toda la lista.
 
-Respuesta:
-
-10. ¿Cómo puede relacionarse un ciclo con el seguimiento de propuestas comunitarias?
-
-Respuesta:
+10 ¿Cómo puede relacionarse un ciclo con el seguimiento de propuestas comunitarias?
+    Respuesta: Permite procesar una por una todas las propuestas recibidas para 
+    marcarlas como "revisadas" o "pendientes", asegurando que ninguna se quede por fuera del análisis.
